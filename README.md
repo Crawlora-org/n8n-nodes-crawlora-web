@@ -5,10 +5,10 @@ into clean, LLM-ready **Markdown**, **HTML**, **links**, or **metadata** in one 
 with managed proxies, headless-browser rendering, and anti-bot handling behind a single
 API call. Works as a regular node and as an **AI Agent tool**.
 
-[Crawlora](https://crawlora.net) is an agent-native web scraping and structured-data API.
+[Crawlora](https://crawlora.net?utm_source=github&utm_medium=referral&utm_campaign=n8n-nodes-crawlora-web) is an agent-native web scraping and structured-data API.
 This package is the focused, single-service **web scraping** node; for the full catalog of
 300+ structured endpoints (search, marketplaces, social, maps, app stores, finance, and
-more) see the [Crawlora MCP server](https://crawlora.net/mcp).
+more) see the [Crawlora MCP server](https://crawlora.net/mcp?utm_source=github&utm_medium=referral&utm_campaign=n8n-nodes-crawlora-web).
 
 ## Installation
 
@@ -28,7 +28,7 @@ npm install n8n-nodes-crawlora-web
 
 ## Credentials
 
-You need a Crawlora API key. Create one in the [Crawlora dashboard](https://crawlora.net/app/api-keys).
+You need a Crawlora API key. Create one in the [Crawlora dashboard](https://crawlora.net/app/api-keys?utm_source=github&utm_medium=referral&utm_campaign=n8n-nodes-crawlora-web).
 
 In n8n, add a **Crawlora API** credential and paste your key. The key is sent as the
 `x-api-key` header on every request.
@@ -79,8 +79,8 @@ custom HTTP node.
 
 ## Resources
 
-- [Crawlora documentation](https://crawlora.net/docs)
-- [Crawlora pricing](https://crawlora.net/pricing) — credit-based, billed on success
+- [Crawlora documentation](https://crawlora.net/docs?utm_source=github&utm_medium=referral&utm_campaign=n8n-nodes-crawlora-web)
+- [Crawlora pricing](https://crawlora.net/pricing?utm_source=github&utm_medium=referral&utm_campaign=n8n-nodes-crawlora-web) — credit-based, billed on success
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/community-nodes/)
 
 ## License

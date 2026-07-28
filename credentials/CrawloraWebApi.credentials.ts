@@ -10,7 +10,7 @@ export class CrawloraWebApi implements ICredentialType {
 
   displayName = 'Crawlora API';
 
-  documentationUrl = 'https://crawlora.net/docs';
+  documentationUrl = 'https://crawlora.net/docs?utm_source=github&utm_medium=referral&utm_campaign=n8n-nodes-crawlora-web';
 
   properties: INodeProperties[] = [
     {
@@ -20,7 +20,8 @@ export class CrawloraWebApi implements ICredentialType {
       typeOptions: { password: true },
       default: '',
       required: true,
-      description: 'Your Crawlora API key. Create one at https://crawlora.net/app/api-keys.',
+      description:
+        'Your Crawlora API key. Create one at [https://crawlora.net/app/api-keys](https://crawlora.net/app/api-keys?utm_source=github&utm_medium=referral&utm_campaign=n8n-nodes-crawlora-web).',
     },
   ];
 
